@@ -57,16 +57,16 @@
     "yargs": "^18.2.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "@octokit/types": "^18.0.0",
     "@ryansonshine/commitizen": "^4.2.8",
     "@ryansonshine/cz-conventional-changelog": "^3.3.4",
     "@types/node": "^26.6.6",
     "@types/validate-npm-package-name": "^4.0.2",
     "@types/yargs": "^17.0.35",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@vitest/coverage-v8": "^5.1.2",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.1",
+    "lint-staged": "^17.6.2",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3",
     "vitest": "^5.0.0"
