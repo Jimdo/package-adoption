@@ -6,12 +6,11 @@ on:
       - beta
 jobs:
   release:
-    runs-on: ubuntu-latest
-    # id-token lets npm publish authenticate with OIDC (trusted publishing).
-    # Nothing in this job writes to GitHub.
+    runs-on: npm-runners
+    # npm publish gets a short-lived token through OIDC, so no npm token is stored.
     permissions:
-      contents: read
       id-token: write
+      contents: read
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
