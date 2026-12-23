@@ -6,7 +6,11 @@ on:
       - beta
 jobs:
   release:
-    runs-on: npm-runners
+    # This repo is public, so the npm-runners group will not hand it a machine:
+    # GitHub keeps runner groups closed to public repositories. Trusted
+    # publishing works from a standard runner, because OIDC does not depend on
+    # the static IPs npm-runners provides. See UXP-4745.
+    runs-on: ubuntu-latest
     # npm publish gets a short-lived token through OIDC, so no npm token is stored.
     permissions:
       id-token: write
